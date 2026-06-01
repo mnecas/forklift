@@ -415,6 +415,7 @@ type NIC struct {
 	DeviceKey      int32  `json:"deviceKey"`
 	PciAddress     string `json:"pciAddress"`
 	StartConnected bool   `json:"startConnected"`
+	Removed        bool   `json:"removed,omitempty"`
 }
 
 // Guest network.
